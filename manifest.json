@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "青禾食品經營看板",
+  "short_name": "青禾看板",
+  "lang": "zh-Hant-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f5ee",
+  "theme_color": "#122c38",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
